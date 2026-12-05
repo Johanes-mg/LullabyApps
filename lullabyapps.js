@@ -6,10 +6,14 @@
   var root = document.documentElement;
   var themeToggle = document.getElementById("theme-toggle");
   var themeIcon = document.getElementById("theme-icon");
+  var themeColorMeta = document.getElementById("theme-color-meta");
   var langSelect = document.getElementById("lang-select");
   var appsGrid = document.getElementById("apps-grid");
+  var footerNav = document.getElementById("footer-nav");
   var dialog = document.getElementById("app-dialog");
   var dialogClose = document.getElementById("dialog-close");
+  var legalDialog = document.getElementById("legal-dialog");
+  var privacyDialog = document.getElementById("privacy-dialog");
   var dialogImg = document.getElementById("dialog-img");
   var dialogTitle = document.getElementById("dialog-title");
   var dialogPkg = document.getElementById("dialog-pkg");
@@ -114,7 +118,6 @@
       priv_p2: "L'ensemble des applications de la suite LullabyApps fonctionnent intégralement hors-ligne. Elles n'embarquent aucun SDK publicitaire, aucun module de télémétrie et aucun mécanisme de profilage. Aucune donnée personnelle, aucun fichier multimédia et aucune note ne quittent votre appareil.",
       priv_h3: "Permissions système",
       priv_p3: "Chaque application demande exclusivement les autorisations Android nécessaires à son fonctionnement local (par exemple : accès à la caméra pour Appareil Photo, accès aux médias locaux pour Galerie et Musique). Aucune permission internet n'est requise.",
-      btn_back_home: "Retour à l'accueil",
       aria_to_dark: "Activer le mode sombre",
       aria_to_light: "Activer le mode clair"
     },
@@ -208,7 +211,6 @@
       priv_p2: "All applications in the LullabyApps suite operate completely offline. They include no ad SDKs, no telemetry modules, and no profiling mechanisms. No personal data, media files, or notes ever leave your device.",
       priv_h3: "System permissions",
       priv_p3: "Each application requests only the Android permissions strictly required for local operation (for example: camera access for Camera, local media access for Gallery and Music). No internet permission is required.",
-      btn_back_home: "Back to home",
       aria_to_dark: "Switch to dark mode",
       aria_to_light: "Switch to light mode"
     }
@@ -359,11 +361,21 @@
 
   var currentTheme = "light";
   var currentLang = "fr";
+  var hasManualTheme = false;
+  var darkMediaQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
   function readStorage(key) {
     try {
-      return window.localStorage.getItem(key);
+      var val = window.localStorage.getItem(key);
+      if (val !== null) {
+        return val;
+      }
     } catch (err) {
+      val = null;
+    }
+    try {
+      return window.sessionStorage.getItem(key);
+    } catch (err2) {
       return null;
     }
   }
@@ -372,7 +384,11 @@
     try {
       window.localStorage.setItem(key, value);
     } catch (err) {
-      return;
+      try {
+        window.sessionStorage.setItem(key, value);
+      } catch (err2) {
+        return;
+      }
     }
   }
 
@@ -389,8 +405,12 @@
   }
 
   function applyTheme(theme) {
-    currentTheme = theme;
-    root.setAttribute("data-theme", theme);
+    var target = theme === "dark" ? "dark" : "light";
+    currentTheme = target;
+    root.setAttribute("data-theme", target);
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute("content", target === "dark" ? "#111210" : "#f6f6f3");
+    }
     updateThemeButton();
   }
 
@@ -415,12 +435,30 @@
 
   var savedTheme = readStorage(THEME_KEY);
   if (savedTheme === "dark" || savedTheme === "light") {
+    hasManualTheme = true;
     applyTheme(savedTheme);
-  } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+  } else if (darkMediaQuery && darkMediaQuery.matches) {
     applyTheme("dark");
   } else {
     applyTheme("light");
   }
+
+  if (darkMediaQuery && typeof darkMediaQuery.addEventListener === "function") {
+    darkMediaQuery.addEventListener("change", function (event) {
+      if (!hasManualTheme) {
+        applyTheme(event.matches ? "dark" : "light");
+      }
+    });
+  }
+
+  window.addEventListener("storage", function (event) {
+    if (event.key === THEME_KEY && (event.newValue === "dark" || event.newValue === "light")) {
+      hasManualTheme = true;
+      applyTheme(event.newValue);
+    } else if (event.key === LANG_KEY && (event.newValue === "fr" || event.newValue === "en")) {
+      applyLanguage(event.newValue);
+    }
+  });
 
   var savedLang = readStorage(LANG_KEY);
   if (savedLang === "en" || savedLang === "fr") {
@@ -432,6 +470,7 @@
   if (themeToggle) {
     themeToggle.addEventListener("click", function () {
       var nextTheme = currentTheme === "dark" ? "light" : "dark";
+      hasManualTheme = true;
       applyTheme(nextTheme);
       writeStorage(THEME_KEY, nextTheme);
     });
@@ -445,7 +484,47 @@
     });
   }
 
+  function showDialog(el) {
+    if (!el) {
+      return;
+    }
+    if (typeof el.showModal === "function") {
+      if (!el.open) {
+        el.showModal();
+      }
+    } else {
+      el.setAttribute("open", "");
+    }
+  }
 
+  function hideDialog(el) {
+    if (!el) {
+      return;
+    }
+    if (typeof el.close === "function") {
+      if (el.open) {
+        el.close();
+      }
+    } else {
+      el.removeAttribute("open");
+    }
+  }
+
+  function bindDialogClose(el) {
+    if (!el) {
+      return;
+    }
+    el.addEventListener("click", function (event) {
+      if (event.target === el) {
+        hideDialog(el);
+        return;
+      }
+      var closeBtn = event.target && event.target.closest ? event.target.closest("[data-close-dialog]") : null;
+      if (closeBtn) {
+        hideDialog(el);
+      }
+    });
+  }
 
   function openAppDialog(appId) {
     var langCatalog = APP_CATALOG[currentLang] || APP_CATALOG.fr;
@@ -473,18 +552,13 @@
     }
     dialogFeatures.textContent = "";
     dialogFeatures.appendChild(fragment);
-
-    if (typeof dialog.showModal === "function") {
-      dialog.showModal();
-    } else {
-      dialog.setAttribute("open", "");
-    }
+    showDialog(dialog);
   }
 
   if (appsGrid) {
     appsGrid.addEventListener("click", function (event) {
-      var target = event.target;
-      if (!target || !target.hasAttribute("data-open-app")) {
+      var target = event.target && event.target.closest ? event.target.closest("[data-open-app]") : null;
+      if (!target) {
         return;
       }
       var appId = target.getAttribute("data-open-app");
@@ -494,19 +568,32 @@
     });
   }
 
-  if (dialogClose && dialog) {
-    dialogClose.addEventListener("click", function () {
-      if (typeof dialog.close === "function") {
-        dialog.close();
-      } else {
-        dialog.removeAttribute("open");
+  if (footerNav) {
+    footerNav.addEventListener("click", function (event) {
+      var target = event.target && event.target.closest ? event.target.closest("[data-open-dialog]") : null;
+      if (!target) {
+        return;
       }
-    });
-
-    dialog.addEventListener("click", function (event) {
-      if (event.target === dialog && typeof dialog.close === "function") {
-        dialog.close();
+      var targetId = target.getAttribute("data-open-dialog");
+      if (targetId === "legal-dialog") {
+        showDialog(legalDialog);
+      } else if (targetId === "privacy-dialog") {
+        showDialog(privacyDialog);
       }
     });
   }
+
+  if (dialogClose && dialog) {
+    dialogClose.addEventListener("click", function () {
+      hideDialog(dialog);
+    });
+    dialog.addEventListener("click", function (event) {
+      if (event.target === dialog) {
+        hideDialog(dialog);
+      }
+    });
+  }
+
+  bindDialogClose(legalDialog);
+  bindDialogClose(privacyDialog);
 })();
