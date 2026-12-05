@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LullabyApps</title>
+<meta name="description" content="LullabyApps réunit une suite évolutive d'applications Android natives, rapides et 100 % hors-ligne, sans publicité ni télémétrie." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+<link rel="canonical" href="https://johanes-mg.github.io/LullabyApps/" />
+<link rel="icon" type="image/png" href="images/icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="LullabyApps" />
+<meta property="og:description" content="Suite évolutive d'applications Android natives, rapides, hors-ligne, sans publicité et sans télémétrie." />
+<meta property="og:url" content="https://johanes-mg.github.io/LullabyApps/" />
+<meta property="og:image" content="https://johanes-mg.github.io/LullabyApps/images/logo.png" />
+<meta property="og:locale" content="fr_FR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="LullabyApps" />
+<meta name="twitter:description" content="Suite évolutive d'applications Android natives, rapides, hors-ligne, sans publicité et sans télémétrie." />
+<meta name="twitter:image" content="https://johanes-mg.github.io/LullabyApps/images/logo.png" />
+<link rel="stylesheet" href="lullabyapps.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LullabyApps",
+  "url": "https://johanes-mg.github.io/LullabyApps/",
+  "inLanguage": "fr",
+  "description": "Portail officiel de la suite évolutive d'applications Android natives LullabyApps : rapides, hors-ligne, sans publicité ni télémétrie.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lullaby",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://johanes-mg.github.io/LullabyApps/images/logo.png"
+    }
+  }
+}
+</script>
+<script src="lullabyapps.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu" data-i18n="skip_link">Aller au contenu principal</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#accueil" aria-label="LullabyApps">
+      <img src="images/logo.png" alt="Logo LullabyApps" width="36" height="36" loading="eager" fetchpriority="high" />
+      <span class="brand-name">LullabyApps</span>
+    </a>
+    <div class="header-actions">
+      <button type="button" class="btn-theme" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false">
+        <img id="theme-icon" src="images/sombre.png" alt="" width="18" height="18" loading="eager" />
+      </button>
+      <select class="lang-select" id="lang-select" aria-label="Langue">
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="hero" id="accueil" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Suite Android native · 100 % hors-ligne</p>
+        <h1 id="hero-title" data-i18n="hero_title">Des applications essentielles, fluides et respectueuses de votre appareil.</h1>
+        <p class="hero-lead" data-i18n="hero_lead">LullabyApps rassemble une suite grandissante d'outils Android du quotidien : photo, galerie, notes, musique et utilitaires système, conçus pour démarrer instantanément, fonctionner sans connexion et rester totalement exempts de publicité et de télémétrie.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#applications" data-i18n="hero_cta_primary">Explorer la suite</a>
+          <a class="btn btn-secondary" href="#avantages" data-i18n="hero_cta_secondary">Voir les avantages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section apps-section" id="applications" aria-labelledby="apps-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-i18n="apps_eyebrow">Catalogue évolutif</p>
+        <h2 id="apps-title" data-i18n="apps_title">Les applications de la suite</h2>
+      </div>
+    </div>
+
+    <div class="apps-grid" id="apps-grid">
+      <article class="app-card" data-app-id="camera">
+        <div class="app-card-top">
+          <img src="images/camera.png" alt="Icône de l'application Appareil Photo" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_camera_name">Appareil Photo</h3>
+            <p class="app-pkg">v5.3.13 · Android 6.0+</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_camera_desc">Viseur sombre à fort contraste pensé pour déclencher vite et sans distraction. Contrôles de zoom, formats 1:1 à plein écran, retardateur, grille de cadrage et paramètres clairs directement accessibles.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_camera_h1">Viseur noir pur avec menu rapide glissant</li>
+          <li data-i18n="app_camera_h2">Ratios 1:1, 3:4, 9:16, Full et retardateur 3s / 5s / 10s</li>
+          <li data-i18n="app_camera_h3">Enregistrement direct en local sans permission internet</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="apk/camera-v5.3.13.apk" download data-i18n="btn_download">Télécharger</a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="camera" data-i18n="btn_specs">Fiche technique</button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="galerie">
+        <div class="app-card-top">
+          <img src="images/galerie.png" alt="Icône de l'application Galerie" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_galerie_name">Galerie</h3>
+            <p class="app-pkg">v5.3.13 · Android 6.0+</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_galerie_desc">Visionneuse photo et vidéo rapide avec regroupement chronologique par jour, zoom par pincement sur la grille, albums intelligents, éditeur photo non destructif et corbeille locale récupérable.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_galerie_h1">Grille dynamique de 2 à 6 colonnes et défilement rapide</li>
+          <li data-i18n="app_galerie_h2">Éditeur intégré : rotation, miroir, contraste, lumière, couleur et chaleur</li>
+          <li data-i18n="app_galerie_h3">Corbeille locale 30 jours avec annulation instantanée (FR, EN, MG)</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="apk/galerie-v5.3.13.apk" download data-i18n="btn_download">Télécharger</a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="galerie" data-i18n="btn_specs">Fiche technique</button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="notes">
+        <div class="app-card-top">
+          <img src="images/notes.png" alt="Icône de l'application Notes" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_notes_name">Notes</h3>
+            <p class="app-pkg">v5.3.13 · Android 6.0+</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_notes_desc">Espace d'écriture et listes de tâches (To-Do) ultra-léger avec mode Aperçu à liens cliquables, carnets, épinglage, archivage, 5 thèmes AMOLED ou clair et sauvegardes portables ZIP et JSON.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_notes_h1">Bascule immédiate entre notes texte et listes de tâches</li>
+          <li data-i18n="app_notes_h2">Carnets, épinglage, archives, corbeille et 6 modes de tri</li>
+          <li data-i18n="app_notes_h3">Export et import ZIP et JSON (compatible Google Keep et Notally)</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="apk/notes-v5.3.13.apk" download data-i18n="btn_download">Télécharger</a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="notes" data-i18n="btn_specs">Fiche technique</button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="musique">
+        <div class="app-card-top">
+          <img src="images/musique.png" alt="Icône de l'application Musique" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_musique_name">Musique</h3>
+            <p class="app-pkg">v5.3.13 · Android 6.0+</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_musique_desc">Lecteur audio hors-ligne complet avec forme d'onde interactive, réglage en temps réel de la vitesse et de la hauteur, boucle A-B, éditeur de tags et pochettes, découpage et export audio modifié.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_musique_h1">Vitesse (50 % à 200 %) et hauteur (-24 à +12 demi-tons) liés ou indépendants</li>
+          <li data-i18n="app_musique_h2">Forme d'onde défilante, boucle A-B, fondu enchaîné et lecture sans blanc</li>
+          <li data-i18n="app_musique_h3">Éditeur de métadonnées et pochettes, découpage et export hors-ligne (FR, EN, ES)</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="apk/musique-v5.3.13.apk" download data-i18n="btn_download">Télécharger</a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="musique" data-i18n="btn_specs">Fiche technique</button>
+        </div>
+      </article>
+
+      <article class="app-card app-card-soon" data-app-id="files">
+        <div class="app-card-top">
+          <img src="images/files.png" alt="Icône de l'application Fichiers" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_files_name">Fichiers</h3>
+            <p class="app-pkg" data-i18n="status_in_dev">En cours de développement</p>
+          </div>
+          <span class="badge badge-soon" data-i18n="badge_soon">Bientôt</span>
+        </div>
+        <p class="app-desc" data-i18n="app_files_desc">Explorateur de stockage local conçu pour naviguer, trier, rechercher et organiser vos dossiers rapidement, sans services cloud imposés ni analyse de vos documents.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_files_h1">Navigation directe par arborescence et tri naturel</li>
+          <li data-i18n="app_files_h2">Opérations locales rapides sur fichiers et dossiers</li>
+          <li data-i18n="app_files_h3">Interface sobre, hors-ligne et sans publicité</li>
+        </ul>
+        <div class="app-card-actions">
+          <button type="button" class="btn btn-download" disabled data-i18n="btn_download">Télécharger</button>
+        </div>
+      </article>
+
+      <article class="app-card app-card-soon" data-app-id="horloge">
+        <div class="app-card-top">
+          <img src="images/horloge.png" alt="Icône de l'application Horloge" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_horloge_name">Horloge</h3>
+            <p class="app-pkg" data-i18n="status_in_dev">En cours de développement</p>
+          </div>
+          <span class="badge badge-soon" data-i18n="badge_soon">Bientôt</span>
+        </div>
+        <p class="app-desc" data-i18n="app_horloge_desc">Réveil, minuteur et chronomètre natifs pensés pour la fiabilité au quotidien, avec une consommation énergétique minimale et une lisibilité immédiate de jour comme de nuit.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_horloge_h1">Alarmes fiables, minuteurs multiples et chronomètre précis</li>
+          <li data-i18n="app_horloge_h2">Mode sombre natif pensé pour l'usage nocturne</li>
+          <li data-i18n="app_horloge_h3">Zéro processus réseau en arrière-plan</li>
+        </ul>
+        <div class="app-card-actions">
+          <button type="button" class="btn btn-download" disabled data-i18n="btn_download">Télécharger</button>
+        </div>
+      </article>
+
+      <article class="app-card app-card-soon" data-app-id="microphone">
+        <div class="app-card-top">
+          <img src="images/microphone.png" alt="Icône de l'application Enregistreur" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_mic_name">Enregistreur</h3>
+            <p class="app-pkg" data-i18n="status_in_dev">En cours de développement</p>
+          </div>
+          <span class="badge badge-soon" data-i18n="badge_soon">Bientôt</span>
+        </div>
+        <p class="app-desc" data-i18n="app_mic_desc">Dictaphone vocal léger pour capturer des mémos, cours ou répétitions musicales directement sur votre stockage interne avec visualisation du niveau sonore en temps réel.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_mic_h1">Capture audio locale instantanée en un geste</li>
+          <li data-i18n="app_mic_h2">Organisation simple et renommage des enregistrements</li>
+          <li data-i18n="app_mic_h3">Confidentialité totale : vos voix restent sur l'appareil</li>
+        </ul>
+        <div class="app-card-actions">
+          <button type="button" class="btn btn-download" disabled data-i18n="btn_download">Télécharger</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section principles-section" id="avantages" aria-labelledby="avantages-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-i18n="benefits_eyebrow">Avantages</p>
+        <h2 id="avantages-title" data-i18n="benefits_title">Pourquoi choisir LullabyApps</h2>
+      </div>
+    </div>
+    <div class="pillars-grid">
+      <article class="pillar-card">
+        <h3 data-i18n="pillar1_title">Zéro publicité</h3>
+        <p data-i18n="pillar1_desc">Aucune bannière, aucun écran interstitiel et aucune suggestion commerciale. Chaque pixel sert uniquement l'action que vous êtes en train d'accomplir.</p>
+      </article>
+      <article class="pillar-card">
+        <h3 data-i18n="pillar2_title">Confidentialité absolue</h3>
+        <p data-i18n="pillar2_desc">Aucune permission internet, aucun SDK analytique, aucun compte requis. Vos photos, musiques, notes et enregistrements ne quittent jamais votre téléphone.</p>
+      </article>
+      <article class="pillar-card">
+        <h3 data-i18n="pillar3_title">Rapidité sur tous les appareils</h3>
+        <p data-i18n="pillar3_desc">Applications natives en Kotlin et Jetpack Compose optimisées avec R8 pour démarrer vite, limiter la mémoire utilisée et préserver votre batterie dès Android 6.0.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section architecture-section" id="architecture" aria-labelledby="arch-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-i18n="arch_eyebrow">Conception native</p>
+        <h2 id="arch-title" data-i18n="arch_title">Pensées pour la fluidité et l'autonomie</h2>
+      </div>
+    </div>
+    <div class="arch-layout">
+      <div class="arch-text">
+        <p data-i18n="arch_p1">Les applications préinstallées accumulent les services en arrière-plan, les synchronisations imposées et les écrans promotionnels. Chaque application LullabyApps recentre l'expérience sur l'essentiel avec des outils concrets et soignés.</p>
+        <p data-i18n="arch_p2">Toutes partagent la même exigence technique : compatibilité étendue dès Android 6.0 (API 23) jusqu'à Android 15 (API 35), fonctionnement 100 % hors-ligne, gestion rigoureuse de la mémoire et absence totale de dépendance aux services tiers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section evolution-section" id="evolution" aria-labelledby="evolution-title">
+    <div class="evolution-box">
+      <div>
+        <p class="eyebrow" data-i18n="evo_eyebrow">Suite en expansion</p>
+        <h2 id="evolution-title" data-i18n="evo_title">Un écosystème vivant qui s'enrichit au fil du temps</h2>
+        <p data-i18n="evo_desc">LullabyApps ne se limite pas à quatre applications. De nouveaux utilitaires essentiels, comme Fichiers, Horloge et Enregistreur, sont en préparation pour offrir un ensemble cohérent, rapide et homogène sur Android, toujours guidé par les mêmes promesses : légèreté, maîtrise locale et zéro distraction.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="app-dialog" id="app-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-inner">
+    <div class="dialog-header">
+      <div class="dialog-title-group">
+        <img id="dialog-img" src="images/logo.png" alt="" width="48" height="48" />
+        <div>
+          <h2 id="dialog-title">Détails</h2>
+          <p class="app-pkg" id="dialog-pkg"></p>
+        </div>
+      </div>
+      <button type="button" class="btn-close" id="dialog-close" aria-label="Fermer la fenêtre" data-i18n="btn_close">Fermer</button>
+    </div>
+    <p class="dialog-summary" id="dialog-summary"></p>
+    <dl class="dialog-specs">
+      <div class="spec-row">
+        <dt data-i18n="dlg_cat">Catégorie</dt>
+        <dd id="dialog-category"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_status">Statut</dt>
+        <dd id="dialog-version"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_compat">Compatibilité</dt>
+        <dd id="dialog-compat"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_perms">Permissions</dt>
+        <dd id="dialog-permissions"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_privacy">Confidentialité</dt>
+        <dd id="dialog-privacy"></dd>
+      </div>
+    </dl>
+    <h3 class="dialog-subhead" data-i18n="dlg_highlights">Points forts</h3>
+    <ul class="dialog-features" id="dialog-features"></ul>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Logo LullabyApps" width="28" height="28" loading="lazy" decoding="async" />
+      <span>LullabyApps · Lullaby</span>
+    </div>
+    <nav class="footer-nav" aria-label="Liens légaux">
+      <a href="mentions-legales.html" data-i18n="footer_legal">Mentions légales</a>
+      <a href="politique-confidentialite.html" data-i18n="footer_privacy">Politique de confidentialité</a>
+    </nav>
+    <p class="footer-copy" data-i18n="footer_copy">Suite Android hors-ligne, sans publicité ni télémétrie.</p>
+  </div>
+</footer>
+</body>
+</html>

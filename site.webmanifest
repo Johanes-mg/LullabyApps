@@ -1,0 +1,20 @@
+{
+  "name": "LullabyApps",
+  "short_name": "LullabyApps",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f6f3",
+  "theme_color": "#1d5746",
+  "icons": [
+    {
+      "src": "images/icon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

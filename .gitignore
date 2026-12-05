@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+*.tmp
+.env
+.env.*
+secrets.*
+config.local.*
+code_source.txt
+.vscode/
+.idea/
