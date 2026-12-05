@@ -11,3 +11,5 @@ config.local.*
 code_source.txt
 .vscode/
 .idea/
+
+.vercel
