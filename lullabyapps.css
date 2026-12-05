@@ -527,7 +527,38 @@ h3 {
 }
 
 .legal-dialog {
-  width: min(640px, calc(100vw - 2rem));
+  width: min(660px, calc(100vw - 2rem));
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.btn-quit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-alt);
+  cursor: pointer;
+  transition: transform 150ms ease, opacity 150ms ease;
+}
+
+.btn-quit:hover {
+  opacity: 0.85;
+}
+
+.btn-quit:active {
+  transform: scale(0.96);
+}
+
+.btn-quit img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
 }
 
 .legal-section {
