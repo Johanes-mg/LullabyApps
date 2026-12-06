@@ -38,8 +38,6 @@
       apps_eyebrow: "Catalogue évolutif",
       apps_title: "Les applications de la suite",
       badge_available: "Disponible",
-      badge_soon: "Bientôt",
-      status_in_dev: "En cours de développement",
       btn_download: "Télécharger",
       btn_specs: "Fiche technique",
       app_camera_name: "Appareil Photo",
@@ -89,9 +87,9 @@
       arch_title: "Pensées pour la fluidité et l'autonomie",
       arch_p1: "Les applications préinstallées accumulent les services en arrière-plan, les synchronisations imposées et les écrans promotionnels. Chaque application LullabyApps recentre l'expérience sur l'essentiel avec des outils concrets et soignés.",
       arch_p2: "Toutes partagent la même exigence technique : compatibilité étendue dès Android 6.0 (API 23) jusqu'à Android 15 (API 35), fonctionnement 100 % hors-ligne, gestion rigoureuse de la mémoire et absence totale de dépendance aux services tiers.",
-      evo_eyebrow: "Suite en expansion",
+      evo_eyebrow: "Suite complète",
       evo_title: "Un écosystème vivant qui s'enrichit au fil du temps",
-      evo_desc: "LullabyApps ne se limite pas à quatre applications. De nouveaux utilitaires essentiels, comme Fichiers, Horloge et Enregistreur, sont en préparation pour offrir un ensemble cohérent, rapide et homogène sur Android, toujours guidé par les mêmes promesses : légèreté, maîtrise locale et zéro distraction.",
+      evo_desc: "LullabyApps réunit sept applications Android natives prêtes au téléchargement (Appareil Photo, Galerie, Notes, Musique, Fichiers, Horloge et Enregistreur) et continue d'évoluer avec les mêmes exigences : légèreté, maîtrise locale et zéro distraction.",
       btn_close: "Fermer",
       dlg_cat: "Catégorie",
       dlg_status: "Statut",
@@ -105,7 +103,7 @@
       legal_eyebrow: "Informations réglementaires",
       legal_title: "Mentions légales",
       legal_h1: "Éditeur et objet du portail",
-      legal_p1: "Le portail LullabyApps est édité à titre indépendant sous la marque logicielle Lullaby, à l'initiative de Johanes-mg. Ce site statique a pour vocation exclusive de présenter, documenter et centraliser les applications Android natives de la suite LullabyApps (Appareil Photo, Galerie, Notes, Musique ainsi que les utilitaires en cours de développement).",
+      legal_p1: "Le portail LullabyApps est édité à titre indépendant sous la marque logicielle Lullaby, à l'initiative de Johanes-mg. Ce site statique a pour vocation exclusive de présenter, documenter et centraliser les applications Android natives de la suite LullabyApps (Appareil Photo, Galerie, Notes, Musique, Fichiers, Horloge et Enregistreur).",
       legal_h2: "Hébergement et disponibilité",
       legal_p2: "Le site web et les fichiers de publication associés sont hébergés sur l'infrastructure GitHub Pages et GitHub Releases (GitHub, Inc.). L'éditeur s'efforce de maintenir l'accès au portail et aux archives de téléchargement de manière continue, sans toutefois pouvoir garantir une disponibilité ininterrompue en cas d'opération de maintenance technique ou d'incident indépendant de sa volonté.",
       legal_h3: "Propriété intellectuelle",
@@ -123,7 +121,7 @@
       priv_h2: "Navigation sur le portail web",
       priv_p2: "Ce site est entièrement statique et fonctionne sans cookie publicitaire, sans traceur analytique et sans script externe. Seules vos préférences locales d'affichage (thème clair ou sombre et langue choisie) sont enregistrées directement dans le stockage local de votre navigateur (localStorage) afin de conserver votre confort de lecture d'une visite à l'autre. Ces informations ne quittent jamais votre navigateur.",
       priv_h3: "Fonctionnement 100 % hors-ligne des applications",
-      priv_p3: "Appareil Photo, Galerie, Notes, Musique ainsi que les prochains utilitaires LullabyApps sont conçus pour fonctionner intégralement hors-ligne. Elles n'embarquent aucun SDK publicitaire, aucun outil de suivi comportemental et aucun rapport de plantage automatique caché. Aucune photo, note, piste audio ou métadonnée n'est synchronisée vers un serveur distant.",
+      priv_p3: "Appareil Photo, Galerie, Notes, Musique, Fichiers, Horloge et Enregistreur sont conçus pour fonctionner intégralement hors-ligne. Elles n'embarquent aucun SDK publicitaire, aucun outil de suivi comportemental et aucun rapport de plantage automatique caché. Aucune photo, note, piste audio ou métadonnée n'est synchronisée vers un serveur distant.",
       priv_h4: "Stockage local et contrôle utilisateur",
       priv_p4: "Toutes les données générées par les applications (préférences, albums personnalisés, corbeille locale, carnets de notes, exports ZIP ou JSON et extraits audio) résident exclusivement dans la mémoire interne ou le stockage partagé de votre appareil. Vous conservez un contrôle total : vous pouvez exporter, déplacer ou supprimer définitivement ces fichiers à tout moment depuis l'application ou le gestionnaire système.",
       priv_h5: "Justification des permissions Android",
@@ -143,8 +141,6 @@
       apps_eyebrow: "Growing catalog",
       apps_title: "Applications in the suite",
       badge_available: "Available",
-      badge_soon: "Soon",
-      status_in_dev: "In development",
       btn_download: "Download",
       btn_specs: "Technical sheet",
       app_camera_name: "Camera",
@@ -153,7 +149,7 @@
       app_camera_h2: "1:1, 3:4, 9:16, Full ratios and 3s / 5s / 10s timer",
       app_camera_h3: "Direct local capture with zero internet permission",
       app_galerie_name: "Gallery",
-      app_galerie_desc: "Fast photo and video browser with chronological day grouping, two-finger grid zoom, smart albums, non-destructive photo editor, and a recoverable local trash bin.",
+      app_galerie_desc: "Fast native photo and video browser with chronological day grouping, two-finger grid zoom, smart albums, non-destructive photo editor, and a recoverable local trash bin.",
       app_galerie_h1: "Dynamic 2 to 6 column grid with fast vertical scroller",
       app_galerie_h2: "Built-in editor: rotate, mirror, contrast, brightness, color, and warmth",
       app_galerie_h3: "30-day local trash with instant undo banner (FR, EN, MG)",
@@ -194,9 +190,9 @@
       arch_title: "Built for speed and battery life",
       arch_p1: "Preinstalled apps accumulate background services, forced cloud sync, and promotional screens. Each LullabyApps utility refocuses the experience on practical, well-crafted essentials.",
       arch_p2: "All apps share the same technical standard: wide compatibility from Android 6.0 (API 23) to Android 15 (API 35), 100% offline operation, disciplined memory management, and zero third-party service dependencies.",
-      evo_eyebrow: "Growing suite",
+      evo_eyebrow: "Complete suite",
       evo_title: "A living ecosystem that keeps expanding",
-      evo_desc: "LullabyApps goes beyond four apps. New daily utilities, including Files, Clock, and Recorder, are underway to form a consistent, fast Android suite guided by the same promises: lightness, local control, and zero distractions.",
+      evo_desc: "LullabyApps brings together seven native Android apps ready to download (Camera, Gallery, Notes, Music, Files, Clock, and Recorder) and continues evolving with the same promises: lightness, local control, and zero distractions.",
       btn_close: "Close",
       dlg_cat: "Category",
       dlg_status: "Status",
@@ -210,7 +206,7 @@
       legal_eyebrow: "Regulatory information",
       legal_title: "Legal notice",
       legal_h1: "Publisher and purpose",
-      legal_p1: "The LullabyApps portal is published independently under the Lullaby software brand by Johanes-mg. This static website is solely dedicated to presenting, documenting, and centralizing the native Android applications of the LullabyApps suite (Camera, Gallery, Notes, Music, and upcoming utilities).",
+      legal_p1: "The LullabyApps portal is published independently under the Lullaby software brand by Johanes-mg. This static website is solely dedicated to presenting, documenting, and centralizing the native Android applications of the LullabyApps suite (Camera, Gallery, Notes, Music, Files, Clock, and Recorder).",
       legal_h2: "Hosting and availability",
       legal_p2: "This website and its associated release files are hosted on GitHub Pages and GitHub Releases infrastructure (GitHub, Inc.). While reasonable care is taken to keep the portal and download links continuously accessible, uninterrupted availability cannot be guaranteed during maintenance or external technical outages.",
       legal_h3: "Intellectual property",
@@ -228,7 +224,7 @@
       priv_h2: "Browsing the web portal",
       priv_p2: "This website is completely static and runs with no advertising cookies, no analytics trackers, and no external scripts. Only your local display preferences (light or dark theme and selected language) are stored directly in your browser's local storage so your reading settings persist between visits. This information never leaves your browser.",
       priv_h3: "100% offline Android applications",
-      priv_p3: "Camera, Gallery, Notes, Music, and upcoming LullabyApps utilities are engineered to operate completely offline. They embed no advertising SDKs, no behavioral tracking libraries, and no hidden crash-reporting services. No photos, notes, audio files, or metadata are ever synchronized to a remote server.",
+      priv_p3: "Camera, Gallery, Notes, Music, Files, Clock, and Recorder are engineered to operate completely offline. They embed no advertising SDKs, no behavioral tracking libraries, and no hidden crash-reporting services. No photos, notes, audio files, or metadata are ever synchronized to a remote server.",
       priv_h4: "Local storage and user control",
       priv_p4: "All data created inside the applications (preferences, custom albums, local trash, notebooks, ZIP or JSON backups, and exported audio clips) stays exclusively in your device's internal or shared storage. You retain full control and can export, move, or permanently delete these files at any time from the app or your system file manager.",
       priv_h5: "Android system permissions",
@@ -295,7 +291,7 @@
       },
       musique: {
         name: "Musique",
-        pkg: "com.musiclullaby.mg",
+        pkg: "com.musiquelullaby.mg",
         icon: "images/musique.png",
         category: "Média",
         version: "Disponible (v5.3.13)",
@@ -305,9 +301,60 @@
         summary: "Lecteur audio hors-ligne compatible MP3, FLAC, WAV, OGG, M4A, OPUS et AAC avec contrôle vitesse et hauteur, forme d'onde interactive, boucle A-B et outils d'édition intégrés.",
         features: [
           "Vitesse (50 % à 200 %) et hauteur (-24 à +12 demi-tons) liés ou indépendants",
-          "Forme d'onde réelle défilante, boucle A-B, crossfade (0 à 12 s) et lecture gapless",
+          "Forme d'onde réelle défilante, boucle A-B, fondu enchaîné et lecture sans blanc",
           "Navigation par dossiers, titres, artistes, albums, genres, récents et file réorganisable",
           "Éditeur de tags et pochettes, découpage d'extraits et export avec vitesse/pitch appliqués"
+        ]
+      },
+      files: {
+        name: "Fichiers",
+        pkg: "com.fileslullaby.mg",
+        icon: "images/files.png",
+        category: "Utilitaires",
+        version: "Disponible (v5.3.13)",
+        compat: "Android 6.0 à 15 (API 23-35)",
+        permissions: "Stockage local et notifications",
+        privacy: "100 % hors-ligne, sans publicité ni télémétrie",
+        summary: "Explorateur de fichiers local conçu pour parcourir, trier, rechercher et organiser vos dossiers et archives rapidement sans services cloud imposés.",
+        features: [
+          "Navigation directe par arborescence, catégories et tri naturel",
+          "Copier, couper, coller, renommer, partager et compression/extraction ZIP & TAR",
+          "Éditeur de texte et visionneuse d'images intégrés",
+          "Interface sobre, hors-ligne et sans publicité"
+        ]
+      },
+      horloge: {
+        name: "Horloge",
+        pkg: "com.horlogelullaby.mg",
+        icon: "images/horloge.png",
+        category: "Utilitaires",
+        version: "Disponible (v5.3.13)",
+        compat: "Android 6.0 à 15 (API 23-35)",
+        permissions: "Notifications d'état uniquement",
+        privacy: "100 % hors-ligne, sans publicité ni télémétrie",
+        summary: "Réveil, horloge mondiale, chronomètre et minuteur natifs pensés pour la fiabilité au quotidien avec une lisibilité claire de jour comme de nuit.",
+        features: [
+          "Alarmes avec sélecteur à molette infinie et options de répétition",
+          "Horloge mondiale, chronomètre avec tours et minuteur avec préréglages",
+          "Thèmes clair et sombre avec interface multilingue",
+          "Zéro processus réseau en arrière-plan"
+        ]
+      },
+      microphone: {
+        name: "Enregistreur",
+        pkg: "com.recorderlullaby.mg",
+        icon: "images/microphone.png",
+        category: "Média",
+        version: "Disponible (v5.3.13)",
+        compat: "Android 6.0 à 15 (API 23-35)",
+        permissions: "Microphone et stockage audio local",
+        privacy: "100 % hors-ligne, sans publicité ni télémétrie",
+        summary: "Enregistreur vocal léger pour capturer des mémos, cours ou répétitions musicales en local avec visualisation d'amplitude en temps réel et lecteur intégré.",
+        features: [
+          "Capture audio locale instantanée avec pause, reprise et aperçu d'amplitude",
+          "Réglages d'extension (m4a, 3gp, ogg), débit binaire et fréquence d'échantillonnage",
+          "Lecteur intégré, recherche, tri et corbeille avec annulation",
+          "Confidentialité totale : vos voix restent sur l'appareil"
         ]
       }
     },
@@ -365,7 +412,7 @@
       },
       musique: {
         name: "Music",
-        pkg: "com.musiclullaby.mg",
+        pkg: "com.musiquelullaby.mg",
         icon: "images/musique.png",
         category: "Media",
         version: "Available (v5.3.13)",
@@ -378,6 +425,57 @@
           "Real scrolling waveform, A-B loop, crossfade (0 to 12 s), and gapless playback",
           "Browse by folders, tracks, artists, albums, genres, recent, and reorderable queue",
           "Tag and cover editor, clip trimming, and export with speed/pitch applied"
+        ]
+      },
+      files: {
+        name: "Files",
+        pkg: "com.fileslullaby.mg",
+        icon: "images/files.png",
+        category: "Utilities",
+        version: "Available (v5.3.13)",
+        compat: "Android 6.0 to 15 (API 23-35)",
+        permissions: "Local storage and notifications",
+        privacy: "100% offline, zero ads, zero telemetry",
+        summary: "Local file explorer built to browse, sort, search, and organize folders and archives quickly without forced cloud services.",
+        features: [
+          "Direct folder tree navigation, categories, and natural sorting",
+          "Copy, cut, paste, rename, share, and ZIP & TAR compression/extraction",
+          "Built-in text editor and image viewer",
+          "Clean, offline, ad-free interface"
+        ]
+      },
+      horloge: {
+        name: "Clock",
+        pkg: "com.horlogelullaby.mg",
+        icon: "images/horloge.png",
+        category: "Utilities",
+        version: "Available (v5.3.13)",
+        compat: "Android 6.0 to 15 (API 23-35)",
+        permissions: "Status notifications only",
+        privacy: "100% offline, zero ads, zero telemetry",
+        summary: "Native alarm, world clock, stopwatch, and timer built for everyday reliability with clear readability day and night.",
+        features: [
+          "Alarms with infinite wheel picker and repeat options",
+          "World clock, stopwatch with laps, and timer with presets",
+          "Light and dark themes with multilingual interface",
+          "Zero background network processes"
+        ]
+      },
+      microphone: {
+        name: "Recorder",
+        pkg: "com.recorderlullaby.mg",
+        icon: "images/microphone.png",
+        category: "Media",
+        version: "Available (v5.3.13)",
+        compat: "Android 6.0 to 15 (API 23-35)",
+        permissions: "Microphone and local audio storage",
+        privacy: "100% offline, zero ads, zero telemetry",
+        summary: "Lightweight voice recorder for capturing memos, lectures, or music rehearsals locally with real-time amplitude display and built-in playback.",
+        features: [
+          "Instant local audio capture with pause, resume, and live amplitude preview",
+          "Configurable format (m4a, 3gp, ogg), bitrate, and sampling rate",
+          "Built-in player, search, sorting, and trash with undo",
+          "Full privacy: your recordings never leave the device"
         ]
       }
     }
