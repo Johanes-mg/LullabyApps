@@ -291,7 +291,7 @@
       },
       musique: {
         name: "Musique",
-        pkg: "com.musiquelullaby.mg",
+        pkg: "com.musiclullaby.mg",
         icon: "images/musique.png",
         category: "Média",
         version: "Disponible (v5.3.13)",
@@ -412,7 +412,7 @@
       },
       musique: {
         name: "Music",
-        pkg: "com.musiquelullaby.mg",
+        pkg: "com.musiclullaby.mg",
         icon: "images/musique.png",
         category: "Media",
         version: "Available (v5.3.13)",
